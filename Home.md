@@ -53,6 +53,7 @@
 * [x] [My 20-Year Experience of Software Development Methodologies -- Ian Miell](https://zwischenzugs.com/2017/10/15/my-20-year-experience-of-software-development-methodologies/)
   > Maybe we’re not here to direct the code, but the code is directing us. Who’s the one compromising reason and logic to grow code? Not the code. It’s the Sapiens.
 * [x] [A dirty dozen: twelve common metric interpretation pitfalls in online controlled experiments Dmitriev et al., KDD 2017](https://blog.acolyer.org/2017/09/25/a-dirty-dozen-twelve-common-metric-interpretation-pitfalls-in-online-controlled-experiments/)
+  > Pure Gold! Here we have twelve wonderful lessons in how to avoid expensive mistakes in companies that are trying their best to be data-driven. A huge thank you to the team from Microsoft for sharing their hard-won experiences with us.
 
 ## Other
 * [x] [Just own the damn robots. -- Joshua M Brown](http://thereformedbroker.com/2017/10/16/just-own-the-damn-robots/)
