@@ -27,7 +27,11 @@
 ## Scala
 * [x] [Functional Programming Principles in Scala](https://www.coursera.org/learn/progfun1)
 * [x] [Functional Program Design in Scala](https://www.coursera.org/learn/progfun2)
-* [ ] [Scala for Java Developers: A Practical Primer -- Toby Weston](https://www.safaribooksonline.com/library/view/scala-for-java/9781484231081/)
+* [x] [Scala for Java Developers: A Practical Primer -- Toby Weston](https://www.safaribooksonline.com/library/view/scala-for-java/9781484231081/) 
+  - Structured into three parts 1) Translation of Java concepts to Scala 2) Focus on FP, introduction to ideas that are not present in OO 3) Pointers on how to introduce Scala in Java teams. Focuses on language concepts and some central ideas of FP in terms of Scala (e.g. immutability, higher-order functions, Monads). Quite alright if you have experience with Java and want to learn or refresh your Scala knowledge)
+* [ ] Scalaz
+* [ ] Unit testing
+* [ ] Akka
 
 ## Cloud
 * [ ] [Kubernetes in Action -- Marko Lukša](https://www.safaribooksonline.com/library/view/kubernetes-in-action/9781617293726/)
