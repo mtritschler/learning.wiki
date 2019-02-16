@@ -24,6 +24,10 @@
   > been around single-threaded programs. Anyone who has debugged multi-threaded 
   > code knows how much more difficult it is to reason about such systems
 
+## Clojure
+* [ ] [Ring](https://github.com/ring-clojure/ring) -- a web-server abstraction for Clojure
+* [ ] [Compojure](https://github.com/weavejester/compojure) -- a request routing library for Ring
+
 ## Scala
 * [x] [Functional Programming Principles in Scala](https://www.coursera.org/learn/progfun1)
 * [x] [Functional Program Design in Scala](https://www.coursera.org/learn/progfun2)
@@ -31,7 +35,11 @@
   - Structured into three parts 1) Translation of Java concepts to Scala 2) Focus on FP, introduction to ideas that are not present in OO 3) Pointers on how to introduce Scala in Java teams. Focuses on language concepts and some central ideas of FP in terms of Scala (e.g. immutability, higher-order functions, Monads). Quite alright if you have experience with Java and want to learn or refresh your Scala knowledge)
 * [ ] Scalaz
 * [ ] Unit testing
+  * [x] [Scalatest](http://www.scalatest.org/)
+  * [ ] Property-based testing, e.g. [Scalacheck](http://www.scalacheck.org/)
 * [ ] Akka
+  * [x] Akka HTTP
+  * [ ] Akka Streams
 
 ## Cloud
 * [ ] [Kubernetes in Action -- Marko Lukša](https://www.safaribooksonline.com/library/view/kubernetes-in-action/9781617293726/)
@@ -58,6 +66,7 @@
   > Maybe we’re not here to direct the code, but the code is directing us. Who’s the one compromising reason and logic to grow code? Not the code. It’s the Sapiens.
 * [x] [A dirty dozen: twelve common metric interpretation pitfalls in online controlled experiments Dmitriev et al., KDD 2017](https://blog.acolyer.org/2017/09/25/a-dirty-dozen-twelve-common-metric-interpretation-pitfalls-in-online-controlled-experiments/)
   > Pure Gold! Here we have twelve wonderful lessons in how to avoid expensive mistakes in companies that are trying their best to be data-driven. A huge thank you to the team from Microsoft for sharing their hard-won experiences with us.
+* [ ] [Coursera: Divide and Conquer, Sorting and Searching, and Randomized Algorithms](https://www.coursera.org/learn/algorithms-divide-conquer)
 
 ## Other
 * [x] [Just own the damn robots. -- Joshua M Brown](http://thereformedbroker.com/2017/10/16/just-own-the-damn-robots/)
