@@ -25,6 +25,7 @@
   > code knows how much more difficult it is to reason about such systems
 
 ## Clojure
+* [ ] [Protocols](https://clojure.org/reference/protocols)
 * [ ] [Ring](https://github.com/ring-clojure/ring) -- a web-server abstraction for Clojure
 * [ ] [Compojure](https://github.com/weavejester/compojure) -- a request routing library for Ring
 
