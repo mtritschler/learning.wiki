@@ -31,6 +31,7 @@ Collection of resources for learning about various topics.
 * [ ] [The OAuth 2.0 Authorization Framework (RFC 6749)](https://tools.ietf.org/html/rfc6749)
 * [ ] [JSON Web Token (JWT) (RFC 7519)](https://tools.ietf.org/html/rfc7519)
 * [ ] [OpenID Connect](https://openid.net/developers/specs/)
+* [ ] [OpenID Connect Profile for SCIM Services](https://openid.net/specs/openid-connect-scim-profile-1_0.html)
 * [ ] [SAML](http://saml.xml.org/saml-specifications)
 * [ ] [System for Cross-domain Identity Management (SCIM)](http://www.simplecloud.info/)
 * [ ] [RFC 7642: SCIM Definitions, Overview, Concepts, and Requirements](https://tools.ietf.org/html/rfc7642)
