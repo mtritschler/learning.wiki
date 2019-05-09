@@ -38,7 +38,9 @@ Collection of resources for learning about various topics.
 * [ ] [RFC 7644: SCIM Protocol](https://tools.ietf.org/html/rfc7644)
 * [x] ~[The difference between Single Sign-On and Federated Identity Management](https://blog.centrify.com/federated-identity-management-vs-sso/)~
   * A vendor of a FIM solution promoting advantages of FIM over SSO. Very basic explanation of SSO ("real" & variants) vs FIM
-* [ ] [What is federated identity management?](https://wso2.com/articles/2018/06/what-is-federated-identity-management)
+* [x] [What is federated identity management?](https://wso2.com/articles/2018/06/what-is-federated-identity-management)
+  * Explaining FIM as agreement "two or more trust domains, to allow users of these trust domains to access applications and services using the same digital identity." Good primer with descriptions for many terms relevant in IAM (basically all possible permutations of _[federated, resident, identity, provider]_)
+* [ ] [Federated Identities: A Developer’s Primer](https://hackernoon.com/federated-identities-a-developers-primer-655a160d66cb)
 
 ## Engineering
 * [x] Metaphors We Compute By -- Alvaro Videla ([blog post](http://alvaro-videla.com/2017/01/metaphors-we-code-by.html), [talk](https://www.youtube.com/watch?v=okUmXP1vAic))
