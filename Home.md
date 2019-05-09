@@ -36,7 +36,8 @@ Collection of resources for learning about various topics.
 * [ ] [RFC 7642: SCIM Definitions, Overview, Concepts, and Requirements](https://tools.ietf.org/html/rfc7642)
 * [ ] [RFC 7643: SCIM Core Schema](https://tools.ietf.org/html/rfc7643)
 * [ ] [RFC 7644: SCIM Protocol](https://tools.ietf.org/html/rfc7644)
-* [ ] [The difference between Single Sign-On and Federated Identity Management](https://blog.centrify.com/federated-identity-management-vs-sso/)
+* [x] ~[The difference between Single Sign-On and Federated Identity Management](https://blog.centrify.com/federated-identity-management-vs-sso/)~
+  * A vendor of a FIM solution promoting advantages of FIM over SSO. Very basic explanation of SSO ("real" & variants) vs FIM
 * [ ] [What is federated identity management?](https://wso2.com/articles/2018/06/what-is-federated-identity-management)
 
 ## Engineering
