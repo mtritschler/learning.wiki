@@ -16,6 +16,10 @@
 
 * [ID Tokens][oidc-spec-terminology] are JWT that contain Claims about the Authentication event. They MAY contain other Claims.
 
+## Further reading
+
+* https://medium.com/@darutk/diagrams-of-all-the-openid-connect-flows-6968e3990660
+
 [auth0-which-grant]: https://auth0.com/docs/api-auth/which-oauth-flow-to-use#is-the-client-a-native-app-or-a-spa-
 [oauth20-spec-access-token]: https://tools.ietf.org/html/rfc6749#section-1.4
 [oauth20-spec-authz-grant]: https://tools.ietf.org/html/rfc6749#section-1.3
