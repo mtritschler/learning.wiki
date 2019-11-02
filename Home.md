@@ -28,16 +28,16 @@ Collection of resources for learning about various topics.
   > code knows how much more difficult it is to reason about such systems
 
 ## IAM
-* [ ] [The OAuth 2.0 Authorization Framework (RFC 6749)](https://tools.ietf.org/html/rfc6749)
+* [x] [The OAuth 2.0 Authorization Framework (RFC 6749)](https://tools.ietf.org/html/rfc6749)
 * [ ] [JSON Web Token (JWT) (RFC 7519)](https://tools.ietf.org/html/rfc7519)
-* [ ] [OpenID Connect](https://openid.net/developers/specs/)
-* [ ] [OpenID Connect Core 1.0](https://openid.net/specs/openid-connect-core-1_0.html)
+* [x] [OpenID Connect](https://openid.net/developers/specs/)
+* [x] [OpenID Connect Core 1.0](https://openid.net/specs/openid-connect-core-1_0.html)
 * [ ] [OpenID Connect Profile for SCIM Services](https://openid.net/specs/openid-connect-scim-profile-1_0.html)
 * [ ] [SAML](http://saml.xml.org/saml-specifications)
-* [ ] [System for Cross-domain Identity Management (SCIM)](http://www.simplecloud.info/)
-* [ ] [RFC 7642: SCIM Definitions, Overview, Concepts, and Requirements](https://tools.ietf.org/html/rfc7642)
-* [ ] [RFC 7643: SCIM Core Schema](https://tools.ietf.org/html/rfc7643)
-* [ ] [RFC 7644: SCIM Protocol](https://tools.ietf.org/html/rfc7644)
+* [x] [System for Cross-domain Identity Management (SCIM)](http://www.simplecloud.info/)
+* [x] [RFC 7642: SCIM Definitions, Overview, Concepts, and Requirements](https://tools.ietf.org/html/rfc7642)
+* [x] [RFC 7643: SCIM Core Schema](https://tools.ietf.org/html/rfc7643)
+* [x] [RFC 7644: SCIM Protocol](https://tools.ietf.org/html/rfc7644)
 * [x] ~[The difference between Single Sign-On and Federated Identity Management](https://blog.centrify.com/federated-identity-management-vs-sso/)~
   * A vendor of a FIM solution promoting advantages of FIM over SSO. Very basic explanation of SSO ("real" & variants) vs FIM
 * [x] [What is federated identity management?](https://wso2.com/articles/2018/06/what-is-federated-identity-management)
