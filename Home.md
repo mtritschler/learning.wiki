@@ -59,6 +59,8 @@ Collection of resources for learning about various topics.
 * [x] [A dirty dozen: twelve common metric interpretation pitfalls in online controlled experiments Dmitriev et al., KDD 2017](https://blog.acolyer.org/2017/09/25/a-dirty-dozen-twelve-common-metric-interpretation-pitfalls-in-online-controlled-experiments/)
   > Pure Gold! Here we have twelve wonderful lessons in how to avoid expensive mistakes in companies that are trying their best to be data-driven. A huge thank you to the team from Microsoft for sharing their hard-won experiences with us.
 * [ ] [Coursera: Divide and Conquer, Sorting and Searching, and Randomized Algorithms](https://www.coursera.org/learn/algorithms-divide-conquer)
+* [x] [Jonathan Blow - Preventing the Collapse of Civilization](https://www.youtube.com/watch?v=pW-SOdj4Kkk)
+  * Increasing complexity leads to knowledge loss, since we have to abstract away lower level details to be able to cope with ever more complex systems. We should strive for making things simpler not by abstraction, but by reducing the absolute complexity of our systems.
 
 ## Search
 * [x] [What every software engineer should know about search -- Max Grigorev](https://medium.com/startup-grind/what-every-software-engineer-should-know-about-search-27d1df99f80d)
