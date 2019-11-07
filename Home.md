@@ -8,6 +8,7 @@ Collection of resources for learning about various topics.
 ## Inbox
 * [ ] http://highscalability.com/latency-everywhere-and-it-costs-you-sales-how-crush-it
 * [ ] https://github.com/binhnguyennus/awesome-scalability
+* [ ] https://techbeacon.com/app-dev-testing/forget-monoliths-vs-microservices-cognitive-load-what-matters
 
 ## Product
 * [ ] [A Virtual Crash Course in Design Thinking -- Stanford](https://dschool.stanford.edu/resources-collections/a-virtual-crash-course-in-design-thinking)
